@@ -1,0 +1,18 @@
+## 1. MM 148
+
+The marathon match 148 was hard. I post 2 versions. The first, **frogs.cpp** and the best solution **frogs2.cpp**.
+
+## 2. Frogs.cpp
+
+This file use a **MCTS**(_**Monte Carlo Tree Search**_) to find the best move.
+
+
+## 3. Frogs2.cpp
+
+This file use this technique 🥇 
+In my best search function _**`Simulate3`**_, i look at all the possible cell and I move.
+
+Each search do a score and a safety score and, I choose the best.
+
+I move in 3 phase: descending, searching coin, and go to the beach.
+
