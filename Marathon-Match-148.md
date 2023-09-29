@@ -22,7 +22,7 @@ You have to change `MAX_COIN `Variable of the ` GameFrog class ` to adapt at eac
 
 I haven't implemented that because I found this technique too late after the end of the challenge.
 
-## 3. Best score.
+## 4. Best score.
 
 I do my best score with this parameter in the tester.jar: **46697 points** with this parameter.
 
