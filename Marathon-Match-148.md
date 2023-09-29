@@ -18,3 +18,11 @@ Each search do a score and a safety score and, I choose the best.
 
 I move in 3 phase: descending, searching coin, and go to the beach.
 
+## 3. Best score.
+
+I do my best score with this parameter in the tester.jar: **46697 points** with this parameter.
+
+_**`-seed 12 -H 30 -W 30 -F 5 -PC 0.6`**_
+
+
+
