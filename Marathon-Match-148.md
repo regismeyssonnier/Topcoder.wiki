@@ -9,7 +9,8 @@ This file use a **MCTS**(_**Monte Carlo Tree Search**_) to find the best move.
 
 ## 3. Frogs2.cpp
 
-This file use this technique 🥇 
+This file use this technique 🥇 :
+
 In my best search function _**`Simulate3`**_, i look at all the possible cell and I move.
 
 Each search do a score and a safety score and, I choose the best.
