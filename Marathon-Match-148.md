@@ -24,7 +24,7 @@ I haven't implemented that because I found this technique too late after the end
 
 ## 4. Best score.
 
-I do my best score with this parameter in the tester.jar: **46697 points** with this parameter.
+I do my best score with this parameter in the tester.jar: **46967 points** with this parameter.
 
 _**`-seed 12 -H 30 -W 30 -F 5 -PC 0.6`**_ 
 
